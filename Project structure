@@ -1,0 +1,16 @@
+ai-music-lyrics-app/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── routes/
+│   │   │   ├── lyrics.py
+│   │   ├── services/
+│   │   │   ├── translator.py
+│   │   ├── models/
+│   │   │   ├── schemas.py
+│   │   └── config.py
+│   │
+│   └── requirements.txt
+│
+└── README.md
